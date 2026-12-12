@@ -1,6 +1,7 @@
 .venv*/
 __pycache__/
 *.pyc
+yolov8n-seg.pt
 
 # Runtime artifacts
 data/

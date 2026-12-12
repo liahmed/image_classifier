@@ -59,7 +59,22 @@ What training does:
   - confusion matrix to `output/confusion_matrix.png`
   - classification report to `output/classification_report.txt`
 
-Expected test accuracy after full training is around **~85%** (can vary by seed/system).
+## Results
+
+The checked-in artifacts below are from an existing evaluation; training was not rerun for this update. The report evaluates the standard CIFAR-10 test split (10,000 images). The artifacts were last modified on **2026-04-30**; the original training run date was not separately recorded.
+
+| Metric | Result |
+|---|---:|
+| Test accuracy | 80.58% |
+| Macro precision | 81.14% |
+| Macro recall | 80.58% |
+| Macro F1-score | 80.36% |
+
+![Training and validation curves](results/training_curves.png)
+
+![CIFAR-10 confusion matrix](results/confusion_matrix.png)
+
+The full per-class evaluation is in [`results/classification_report.txt`](results/classification_report.txt).
 
 ## Predict on a Single Image
 
@@ -98,8 +113,5 @@ What it does:
 
 ## Sample Output Screenshots
 
-Add screenshots here after running training:
-- `output/training_curves.png`
-- `output/confusion_matrix.png`
-- terminal prediction output screenshot
+The evaluation plots are included in `results/`.
 
